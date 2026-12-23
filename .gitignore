@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+*.log
+!projects/ssh-log-analyzer/sample_auth.log
+baseline.json
+*.pem
+*.key
